@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Exercícios JS Compacto</title>
+</head>
+<body>
+<h1>Exercícios de JavaScript</h1>
+
+<!-- Exercício 1: Novo Salário -->
+<h2>1. Novo Salário</h2>
+Salário: <input id="sal1" type="number" value="10000"><br>
+Abono: <input id="abo1" type="number" value="1000"><br>
+<button onclick="res1()">Calcular</button>
+<div id="res1"></div>
+
+<!-- Exercício 2: Média 4 Notas -->
+<h2>2. Média de 4 Notas</h2>
+Nota 1: <input id="n1" type="number" value="10" step="0.1"><br>
+Nota 2: <input id="n2" type="number" value="8" step="0.1"><br>
+Nota 3: <input id="n3" type="number" value="7" step="0.1"><br>
+Nota 4: <input id="n4" type="number" value="7.5" step="0.1"><br>
+<button onclick="res2()">Calcular</button>
+<div id="res2"></div>
+
+<!-- Exercício 3: Salário Líquido -->
+<h2>3. Salário Líquido</h2>
+Bruto: <input id="bruto" type="number" value="2000"><br>
+Adicional: <input id="add" type="number" value="500"><br>
+Horas Extras: <input id="he" type="number" value="100"><br>
+Descontos: <input id="desc" type="number" value="200"><br>
+<button onclick="res3()">Calcular</button>
+<div id="res3"></div>
+
+<!-- Exercício 4: Diferença de Produtos -->
+<h2>4. Diferença de Produtos</h2>
+N1: <input id="d1" type="number" value="5" step="0.1"><br>
+N2: <input id="d2" type="number" value="6" step="0.1"><br>
+N3: <input id="d3" type="number" value="7" step="0.1"><br>
+N4: <input id="d4" type="number" value="8" step="0.1"><br>
+<button onclick="res4()">Calcular</button>
+<div id="res4"></div>
+
+<script>
+function res1(){
+  let s=+document.getElementById("sal1").value;
+  let a=+document.getElementById("abo1").value;
+  document.getElementById("res1").innerText="Novo Salário: R$ "+(s+a).toFixed(2);
+}
+
+function res2(){
+  let n1=+document.getElementById("n1").value;
+  let n2=+document.getElementById("n2").value;
+  let n3=+document.getElementById("n3").value;
+  let n4=+document.getElementById("n4").value;
+  document.getElementById("res2").innerText="Média Final: "+((n1+n2+n3+n4)/4).toFixed(1);
+}
+
+function res3(){
+  let b=+document.getElementById("bruto").value;
+  let add=+document.getElementById("add").value;
+  let he=+document.getElementById("he").value;
+  let d=+document.getElementById("desc").value;
+  document.getElementById("res3").innerText="Salário Líquido: R$ "+(b+add+he*5-d).toFixed(2);
+}
+
+function res4(){
+  let n1=+document.getElementById("d1").value;
+  let n2=+document.getElementById("d2").value;
+  let n3=+document.getElementById("d3").value;
+  let n4=+document.getElementById("d4").value;
+  document.getElementById("res4").innerText="Diferença: "+((n1*n2)-(n3*n4)).toFixed(1);
+}
+</script>
+
+</body>
+</html>
